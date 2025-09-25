@@ -1,0 +1,5 @@
+{
+  "name": "Club Cầu Lông Anh Em IT",
+  "description": "An application to manage and generate doubles match schedules for a badminton club. Users can select present members, and the app generates a balanced, pre-defined schedule based on the number of players.",
+  "requestFramePermissions": []
+}
